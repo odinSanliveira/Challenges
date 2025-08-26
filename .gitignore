@@ -1,0 +1,65 @@
+# Arquivos do Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.cache
+*.ilk
+*.meta
+*.obj
+*.pch
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+# Pastas de build
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+
+# Arquivos do NuGet
+packages/
+*.nupkg
+.nuget/
+NuGet.exe
+
+# Arquivos de backup e swap
+*~
+*.swp
+*.swo
+
+# Arquivos do Resharper
+*.csproj.Recipes
+*.resharper
+*.sln.resharper
+
+# Arquivos do Team City
+_TeamCity*
+
+# Arquivos do StyleCop
+StyleCop.Cache
+
+# Arquivos do DotCover
+*.dotCover
+
+# Arquivos do Visual Studio Code
+.vscode/
